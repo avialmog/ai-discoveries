@@ -1,3 +1,5 @@
+<img src="icon.svg" width="96" height="96" alt="">
+
 # What AI has discovered
 
 A searchable catalogue, in English and Hebrew, of results AI has solved, discovered or designed. Open `index.html` in a browser; there is nothing to install.
